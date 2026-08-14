@@ -1,4 +1,3 @@
-# Desafio-python-Sistema-bancario-
 # Desafio Python - Sistema Bancário
 
 Segundo desafio do bootcamp de Python, com novas funcionalidades adicionadas ao sistema bancário simples desenvolvido anteriormente.
